@@ -52,7 +52,7 @@ pip install matplotlib tqdm scikit-learn
 
 ## 📦 Data and weights
 
-- Pretrained weights: [download](https://drive.google.com/file/d/1j3iD6Yv0pG97RsOgnU-jdiFhPKaNipUW/view?usp=sharing)
+- Pretrained weights: [download](https://drive.google.com/file/d/1LlqtHrFvU5_JJgpXS8wdDtKFK8iMrMtz/view?usp=drive_link)
 - Test data: [download](https://drive.google.com/file/d/1tLQBUBAMJLIcW3KtS5gSXzuuKmdG9VOD/view?usp=share_link)
 - Training data: [ML4CO-Bench-101-SL](https://huggingface.co/datasets/ML4CO/ML4CO-Bench-101-SL/tree/main/train_dataset)
 
